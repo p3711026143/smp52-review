@@ -1,0 +1,718 @@
+[
+ {
+  "id": "0.2",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-0.1. Narration used word for word.",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Opens with a real event (Bradford, 1985) to show why the hazard check matters.",
+   "A true or false question follows the clip: 'Someone could have found both problems before the match.'"
+  ],
+  "lx_lines": [
+   "Captions in English and Arabic, with a transcript under the video.",
+   "Short opening clip, then one tap to answer; 5 XP, plus 10 XP for a first-time right answer."
+  ],
+  "design_lines": [
+   "Kept as video: the point is how fast the fire spread, which a still picture can't show.",
+   "No people in the clip."
+  ],
+  "update": false
+ },
+ {
+  "id": "0.4",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-0.2 three cards, word for word. Card 3 follows the 3 Nov update: marshals never fight a fire.",
+  "id_lines": [
+   "Shows the lesson's three objectives before teaching starts, so learners know what they will be able to do."
+  ],
+  "lx_lines": [
+   "Tap to flip; open all three to continue.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Cards with icons instead of the presenter video FS-0.2 describes; the same words are on the cards."
+  ],
+  "update": false
+ },
+ {
+  "id": "0.5",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-0.1 narration (end of the opening).",
+  "id_lines": [
+   "Ends the opening with one takeaway: 'Rubbish and locked exits - two things someone could have found before the match.'"
+  ],
+  "lx_lines": [
+   "Short close with progress shown; 10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson, so learners know a section is done."
+  ],
+  "update": false
+ },
+ {
+  "id": "1.1",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-1.1. Narration used word for word.",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Watch first; the next screen repeats the same points as three icon lines and a smoke callout.",
+   "One takeaway in your words: 'Take one away and it goes out.'"
+  ],
+  "lx_lines": [
+   "Built for new marshals with little stadium experience, mostly on their own phones.",
+   "Captions in English and Arabic, with a transcript under the video.",
+   "One short clip; 5 XP for watching it."
+  ],
+  "design_lines": [
+   "Kept as video: FS-1.1 asks for an animation, and its points are movement ('it goes out', 'it spreads fast').",
+   "No people in the clip."
+  ],
+  "update": false
+ },
+ {
+  "id": "1.2",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-1.1 fire triangle and smoke callout, word for word.",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Fuel, heat and oxygen as three short lines with your examples, right after the animation."
+  ],
+  "lx_lines": [
+   "One idea per line with an icon, easy to read on a phone."
+  ],
+  "design_lines": [
+   "Callout box for the safety line: 'Smoke can kill - it is hot, poisonous and blinding.'"
+  ],
+  "update": false
+ },
+ {
+  "id": "1.3",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-1.2 stadium cut-away and its six hazard spots, word for word.",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Learners explore the six hazards in place instead of reading a list (apply level)."
+  ],
+  "lx_lines": [
+   "Tap the places; open at least 5 of the 6 to continue.",
+   "The six places are also listed as buttons under the picture for screen readers."
+  ],
+  "design_lines": [
+   "FS-1.2's cut-away drawn as one stadium picture with no text in it.",
+   "Became an activity instead of a narrated clip, so the learner does the looking."
+  ],
+  "update": false
+ },
+ {
+  "id": "1.5",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-1.3 E-X-I-T-S, word for word.",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Your five-letter check, one letter at a time."
+  ],
+  "lx_lines": [
+   "Tap each letter to read its line.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Icons for each letter instead of the narrated E-X-I-T-S clip; every spoken line is on screen."
+  ],
+  "update": false
+ },
+ {
+  "id": "1.6",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-1.3 fix-or-report rule and the locked-exit red line, word for word.",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Gives the decision rule learners use in the activities that follow: fix it if quick and safe, otherwise report."
+  ],
+  "lx_lines": [
+   "Two short lines and one callout; no tapping needed."
+  ],
+  "design_lines": [
+   "The picture is a frame from the E-X-I-T-S clip; the lesson keeps five videos in total, the rest became pictures or activities."
+  ],
+  "update": false
+ },
+ {
+  "id": "1.7",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-1.4 knowledge check 1 (Section 6.1), word for word.",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Practice question on a safety-critical point (a chained, padlocked exit), straight after it is taught."
+  ],
+  "lx_lines": [
+   "Not scored against the learner: they retry until right. 5 XP, plus 10 XP for a first-time right answer.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Plain question screen so the decision is the focus."
+  ],
+  "update": false
+ },
+ {
+  "id": "1.8",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-1.3 narration (end) and the Section 7 job aid 'Before gates open - E-X-I-T-S'.",
+  "id_lines": [
+   "Ends lesson 1 with one takeaway: 'A locked exit - report it and stay with it, from a safe position.'"
+  ],
+  "lx_lines": [
+   "Offers your job aid to keep; 10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson."
+  ],
+  "update": false
+ },
+ {
+  "id": "2.1",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-2.1 five steps, word for word, with the narration on the card backs.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "The five R.I.E.F.A. steps, one card each, in order (apply level)."
+  ],
+  "lx_lines": [
+   "Turn all five cards to continue.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Cards on a picture of the concourse by Kiosk 7, the place used later in the lesson."
+  ],
+  "update": false
+ },
+ {
+  "id": "2.2",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-2.1 narration and pointer, word for word, with the 3 Nov update (step F is 'Form a perimeter').",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message); Objective 3 (your job at a fire: never fight it, hand over to Civil Defence).",
+   "Makes clear who takes charge: Civil Defence take command when they arrive."
+  ],
+  "lx_lines": [
+   "Two lines and a callout; no tapping needed."
+  ],
+  "design_lines": [
+   "Callout points on to the full evacuation steps in Lesson 10.2."
+  ],
+  "update": false
+ },
+ {
+  "id": "2.3",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-2.2 radio message card, word for word, split by its own labels.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "The model message in parts: call sign, where, what, who, what I'm doing, over."
+  ],
+  "lx_lines": [
+   "Tap each part to read it.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Each part has an icon so the order is easy to remember."
+  ],
+  "update": false
+ },
+ {
+  "id": "2.4",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-2.2 note, fallback box and narration, word for word.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "What to say on the radio ('Incident White', not 'fire') and what to say to fans."
+  ],
+  "lx_lines": [
+   "Two lines and a callout; no tapping needed."
+  ],
+  "design_lines": [
+   "Your fallback box shown as a callout."
+  ],
+  "update": false
+ },
+ {
+  "id": "2.5",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-2.3 knowledge check 2 (Section 6.1), word for word.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "Practice question on a safety-critical point: smoke from a bin, what comes first."
+  ],
+  "lx_lines": [
+   "Retry until right. 5 XP, plus 10 XP for a first-time right answer.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Plain question screen so the decision is the focus."
+  ],
+  "update": false
+ },
+ {
+  "id": "2.6",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-2.2 narration (end) and the Section 7 job aid 'Fire or smoke - R.I.E.F.A.'.",
+  "id_lines": [
+   "Ends lesson 2 with one takeaway: 'Raise the alarm on your radio first.'"
+  ],
+  "lx_lines": [
+   "Offers your job aid to keep; 10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson."
+  ],
+  "update": false
+ },
+ {
+  "id": "3.1",
+  "content": "Added in the 3 Nov content update (marshals never fight a fire); not in the v1.0 script.",
+  "id_lines": [
+   "Teaches Objective 3 (your job at a fire: never fight it, hand over to Civil Defence).",
+   "Six cards on the marshal's job at a fire, replacing the extinguisher lesson."
+  ],
+  "lx_lines": [
+   "Flip cards one at a time; open all six to continue.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Uses pictures already in the course."
+  ],
+  "update": true
+ },
+ {
+  "id": "3.4",
+  "content": "Added in the 3 Nov content update (marshals never fight a fire); not in the v1.0 script.",
+  "id_lines": [
+   "Ends lesson 3 with one takeaway: 'Never fight a fire. Raise the alarm, move people away and form a perimeter.'"
+  ],
+  "lx_lines": [
+   "Offers the job aid to keep; 10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson."
+  ],
+  "update": true
+ },
+ {
+  "id": "4.1",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-4.1 split-screen drama (the poor call) and narration, word for word.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "Shows the wrong way first, then the right way, so the difference is clear.",
+   "True or false after the clip: 'Majed's shout kept the fans safe.'"
+  ],
+  "lx_lines": [
+   "Captions in English and Arabic, with a transcript under the video.",
+   "5 XP, plus 10 XP for a first-time right answer."
+  ],
+  "design_lines": [
+   "Kept as video: FS-4.1 is a drama, and the crowd's reaction is the point.",
+   "The two halves of the split screen play one after the other: the poor call first."
+  ],
+  "update": false
+ },
+ {
+  "id": "4.2",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-4.1 split-screen drama (the good call), narration and dialogue, word for word.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "The right way, straight after the wrong way.",
+   "True or false: 'Noura reported the gas as done.'"
+  ],
+  "lx_lines": [
+   "Captions in English and Arabic, with a transcript under the video.",
+   "5 XP, plus 10 XP for a first-time right answer."
+  ],
+  "design_lines": [
+   "Kept as video: FS-4.1 is a drama.",
+   "Shown straight after the poor call."
+  ],
+  "update": false
+ },
+ {
+  "id": "4.3",
+  "content": "Added in the 3 Nov content update (marshals never fight a fire); not in the v1.0 script.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "Spot the difference between Majed and Noura (understand level); not scored."
+  ],
+  "lx_lines": [
+   "Three quick questions, one tap each.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Short chip choices so it is quick on a phone."
+  ],
+  "update": true
+ },
+ {
+  "id": "4.4",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-4.1 narration: Noura's actions word for word; the wrong options come from Majed's half and the employee's role.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "Learners pick everything Noura did, recalling the good call."
+  ],
+  "lx_lines": [
+   "Tap all that apply, then check; feedback says what was missing or extra. 10 XP, plus 10 XP first time right.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Plain list so the choices are easy to compare."
+  ],
+  "update": false
+ },
+ {
+  "id": "4.5",
+  "content": "Added in the 3 Nov content update (marshals never fight a fire); not in the v1.0 script. Replaces the P.A.S.S. extinguisher demonstration and the fire-blanket clip.",
+  "id_lines": [
+   "Teaches Objective 3 (your job at a fire: never fight it, hand over to Civil Defence).",
+   "What goes in the handover report to Civil Defence."
+  ],
+  "lx_lines": [
+   "Tap the cards that belong, then check; feedback says what was missing or extra.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "No extinguisher or fire-blanket footage, so nothing shows a marshal fighting a fire."
+  ],
+  "update": true
+ },
+ {
+  "id": "4.6",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-4.1 narration (end).",
+  "id_lines": [
+   "Ends lesson 4 with one takeaway: 'Raise the alarm calmly, then give people a direction along the approved route.'"
+  ],
+  "lx_lines": [
+   "10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson."
+  ],
+  "update": false
+ },
+ {
+  "id": "5.1",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-5.1 and Section 5.1: six hazards, the right choice and feedback, word for word. Hazards 1 and 3 follow the 3 Nov update (report).",
+  "id_lines": [
+   "Teaches Objective 1 (spot hazards with the E-X-I-T-S check; fix or report).",
+   "Practice: find each hazard on one picture, then choose fix it, report it, or report it and stay."
+  ],
+  "lx_lines": [
+   "One hazard at a time; 5 XP per hazard found and per right choice.",
+   "The six hazards are also buttons under the picture for screen readers."
+  ],
+  "design_lines": [
+   "One concourse picture with your six hazards placed in it; no text in the picture."
+  ],
+  "update": false
+ },
+ {
+  "id": "5.2",
+  "content": "Added in the 3 Nov content update (marshals never fight a fire); not in the v1.0 script. Hand over to Civil Defence comes before follow orders, as lessons 2 and 4 teach (decided 15 Nov).",
+  "id_lines": [
+   "Teaches Objective 3 (your job at a fire: never fight it, hand over to Civil Defence).",
+   "Puts the six response steps in order (apply level); each step has its own feedback."
+  ],
+  "lx_lines": [
+   "Tap the steps in order; no dragging. 10 XP, plus 20 XP first time right.",
+   "Right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Icons on each step card."
+  ],
+  "update": true
+ },
+ {
+  "id": "5.3",
+  "content": "Added in the 3 Nov content update (marshals never fight a fire); not in the v1.0 script.",
+  "id_lines": [
+   "Teaches Objective 3 (your job at a fire: never fight it, hand over to Civil Defence).",
+   "Sort ten actions into 'my role' or 'not my role'."
+  ],
+  "lx_lines": [
+   "Tap a card, then its box; no timer.",
+   "Right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Two clear boxes so the choice is simple."
+  ],
+  "update": true
+ },
+ {
+  "id": "5.4",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.3 card 1 feedback (end).",
+  "id_lines": [
+   "Ends lesson 5 with one takeaway: 'Alarm always first.'"
+  ],
+  "lx_lines": [
+   "10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.1",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-6.1 narration and Section 5.4 setting, word for word.",
+  "id_lines": [
+   "Sets up the scenario that applies objectives 1 to 3: half-time, Concourse Level 1, about 400 fans; you're Marshal 22."
+  ],
+  "lx_lines": [
+   "Captions in English and Arabic, with a transcript under the video.",
+   "5 XP."
+  ],
+  "design_lines": [
+   "Kept as video: it starts the story the three decisions follow."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.2",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 1, situation word for word.",
+  "id_lines": [
+   "Teaches Objective 2 (raise the alarm with R.I.E.F.A. and an 'Incident White' message).",
+   "Decision 1 of 3: grey smoke behind Kiosk 7. Three options, each with its own consequence."
+  ],
+  "lx_lines": [
+   "Every choice shows its result; the best choice moves the story on. 30 XP for each first-time best.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Scene picture from the same place as the story clip."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.3",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 1 option A: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this choice is unsafe."
+  ],
+  "lx_lines": [
+   "Wrong choices show what happens and why, then 'Try again'."
+  ],
+  "design_lines": [
+   "Start picture of the consequence clip instead of the clip; the lesson keeps five videos in total."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.4",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 1 option B: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this is the best choice."
+  ],
+  "lx_lines": [
+   "Moves the story on."
+  ],
+  "design_lines": [
+   "Start picture of the consequence clip instead of the clip; the lesson keeps five videos in total."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.5",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 1 option C: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this choice is unsafe: never move towards the hazard."
+  ],
+  "lx_lines": [
+   "Wrong choices show what happens and why, then 'Try again'."
+  ],
+  "design_lines": [
+   "The decision picture is reused."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.6",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 2, situation word for word; options B and C follow the 3 Nov update.",
+  "id_lines": [
+   "Teaches Objective 3 (your job at a fire: never fight it, hand over to Civil Defence).",
+   "Decision 2 of 3: a fryer on fire and a worker with a jug of water."
+  ],
+  "lx_lines": [
+   "Every choice shows its result. 30 XP for each first-time best.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Scene picture of the kiosk."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.7",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 2 option A: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this choice is unsafe."
+  ],
+  "lx_lines": [
+   "Wrong choices show what happens and why, then 'Try again'."
+  ],
+  "design_lines": [
+   "The decision picture is reused."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.8",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 2 option B: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this is the best choice."
+  ],
+  "lx_lines": [
+   "Moves the story on."
+  ],
+  "design_lines": [
+   "A still instead of the planned clip: the clip showed a fire being smothered, and marshals never fight a fire."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.9",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 2 option C: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this choice is unsafe."
+  ],
+  "lx_lines": [
+   "Wrong choices show what happens and why, then 'Try again'."
+  ],
+  "design_lines": [
+   "The decision picture is reused."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.10",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 3, situation word for word; stem and options follow the 3 Nov update.",
+  "id_lines": [
+   "Teaches Objective 3 (your job at a fire: never fight it, hand over to Civil Defence).",
+   "Decision 3 of 3."
+  ],
+  "lx_lines": [
+   "Every choice shows its result. 30 XP for each first-time best.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Scene picture; the old 'extinguisher empty' picture was taken out."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.11",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 3 option A: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this choice is unsafe."
+  ],
+  "lx_lines": [
+   "Wrong choices show what happens and why, then 'Try again'."
+  ],
+  "design_lines": [
+   "A still instead of the old clip, which no longer matches the story."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.12",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 3 option B: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this is the best choice: Civil Defence take command with good information."
+  ],
+  "lx_lines": [
+   "Moves the story on."
+  ],
+  "design_lines": [
+   "A still instead of the old clip, which no longer matches the story."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.13",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), Section 5.4 decision 3 option C: rating, consequence and feedback, word for word.",
+  "id_lines": [
+   "Shows why this choice is poor."
+  ],
+  "lx_lines": [
+   "Wrong choices show what happens and why, then 'Try again'."
+  ],
+  "design_lines": [
+   "A still instead of the old clip, which no longer matches the story."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.14",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-6.1 end and FS-7.1 narration; the lines are your consequence text.",
+  "id_lines": [
+   "Recap of the learner's own path: what they chose at each decision."
+  ],
+  "lx_lines": [
+   "Shows their score (30 XP for each first-time best)."
+  ],
+  "design_lines": [
+   "One line per decision with an icon."
+  ],
+  "update": false
+ },
+ {
+  "id": "6.15",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-6.1 narration (end).",
+  "id_lines": [
+   "Ends lesson 6 with one takeaway: 'Every choice has a consequence.'"
+  ],
+  "lx_lines": [
+   "10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson."
+  ],
+  "update": false
+ },
+ {
+  "id": "7.2",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-7.1 recap, word for word, with the 3 Nov update; job-aid button.",
+  "id_lines": [
+   "Summary of the whole lesson, objectives 1 to 3."
+  ],
+  "lx_lines": [
+   "Tap each point to read it; download the Fire Action Card.",
+   "Every choice is a labelled button; right and wrong show a tick or cross and words, never colour alone."
+  ],
+  "design_lines": [
+   "Icons instead of the narrated recap clip; every spoken line is on screen."
+  ],
+  "update": false
+ },
+ {
+  "id": "7.3",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-7.1 narration (end).",
+  "id_lines": [
+   "Ends the summary with one takeaway: 'Raise the alarm first.'"
+  ],
+  "lx_lines": [
+   "10 XP."
+  ],
+  "design_lines": [
+   "Same lesson-end layout as every lesson."
+  ],
+  "update": false
+ },
+ {
+  "id": "7.4",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-7.2 lesson check, questions from the Section 6.2 bank.",
+  "id_lines": [
+   "5 questions drawn from the bank, at least one per objective and at least two safety questions.",
+   "Pass mark 70%, and every safety question must be right."
+  ],
+  "lx_lines": [
+   "Unlimited retries; feedback after each question; questions in a random order."
+  ],
+  "design_lines": [
+   "One question per screen."
+  ],
+  "update": false
+ },
+ {
+  "id": "D.1",
+  "content": "Your script, AFC27 SMP Lesson 5.2 Fire Safety (v1.0), FS-7.3 badge, 'Practise it on the day' card and next lesson, word for word.",
+  "id_lines": [
+   "Ends with something to do on the job: the 'Practise it on the day' card."
+  ],
+  "lx_lines": [
+   "Badge 'Fire Watch' earned; points to the next lesson."
+  ],
+  "design_lines": [
+   "Same lesson-complete layout as every lesson."
+  ],
+  "update": false
+ }
+]
